@@ -1,66 +1,122 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>Products - Nike</title>
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css"
-        integrity="sha512-10/jx2EXwxxWqCLX/hHth/vu2KY3jCF70dCQB8TSgNjbCVAC/8vai53GfMDrO2Emgwccf2pJqxct9ehpzG+MTw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.0/css/all.min.css">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <!-- Các phần sẽ được nạp động -->
-  <div id="header"></div>
-
-  <main>
-    <div id="products"></div>
-  </main>
-  
-  <div id="footer"></div>
-
-  <!-- JS -->
-  <script src="script.js"></script>
-  <script>
-    // Đảm bảo DOM đã sẵn sàng
-    document.addEventListener('DOMContentLoaded', function() {
-      // Load products page components
-      async function loadProductsPage() {
-        try {
-          await Promise.all([
-            loadComponent("header", "header.html"),
-            loadComponent("products", "products.html"),
-            loadComponent("footer", "footer.html"),
-          ]);
-        } catch (error) {
-          console.error('Error loading components:', error);
-        }
-      }
-      
-      // Đợi script.js load xong
-      if (typeof loadComponent !== 'undefined') {
-        loadProductsPage();
-      } else {
-        // Nếu chưa có, đợi thêm một chút
-        setTimeout(function() {
-          if (typeof loadComponent !== 'undefined') {
-            loadProductsPage();
-          } else {
-            console.error('loadComponent function not found');
-          }
-        }, 100);
-      }
-    });
-  </script>
-   
-</body>
-</html>
-
+<main>
+<div class="products">
+      <div class="row">
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/28b2ee74-c5f5-46cd-a5a7-5e1ccc9297da/air-max-plus-shoes-SWRML2.png"
+              alt="Product 1">
+            <h3>Nike Air Max Plus</h3>
+            <p>Sustainable Materials</p>
+            <span class="price">$19.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/745aee22-e411-4aa8-970d-4037b9a42fb3/air-max-dn-shoes-drXjb8.png"
+              alt="Product 2">
+            <h3>Nike Air Max Dn</h3>
+            <p>BestSeller</p>
+            <span class="price">$29.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/5fe30fc4-2645-4d1e-b3f8-70da145e0f74/air-max-97-shoes-EBZrb8.png"
+              alt="Product 3">
+            <h3>Nike Air Max 97</h3>
+            <p>Just In</p>
+            <span class="price">$39.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="products">
+      <div class="row">
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b0107536-4b6c-4421-a19a-85a7a8238456/air-jordan-1-mid-se-shoes-v8XHxD.png"
+              alt="Product 1">
+            <h3>Air Jordan 1 Mid SE </h3>
+            <p>Sustainable Materials</p>
+            <span class="price">$19.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e3923e9e-6432-4f5f-81b5-84d81cc29bdb/air-jordan-1-hi-flyease-older-shoes-LdMh25.png"
+              alt="Product 2">
+            <h3>Air Jordan 1 Hi FlyEase</h3>
+            <p>BestSeller</p>
+            <span class="price">$29.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/0c58513b-36ba-4bc9-964f-c80ebdf3ae2a/air-jordan-1-mid-shoes-86f1ZW.png"
+              alt="Product 3">
+            <h3>Air Jordan 1 Mid</h3>
+            <p>Just In</p>
+            <span class="price">$39.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+    <div class="products">
+      <div class="row">
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a9d0c205-ba18-4bcc-93df-667bdb8f4d63/jordan-post-slides-l46X9x.png"
+              alt="Product 1">
+            <h3>Jordan Post</h3>
+            <p>Sustainable Materials</p>
+            <span class="price">$19.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/6eac3b0d-38f3-4768-9be8-2d0574367b09/jordan-sophia-slides-zJjKQC.png"
+              alt="Product 2">
+            <h3>Jordan Sophia</h3>
+            <p>BestSeller</p>
+            <span class="price">$29.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+        <div class="product">
+          <div class="overlay"></div>
+          <a href="#"><img
+              src="https://static.nike.com/a/images/c_limit,w_592,f_auto/t_product_v1/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/4d879e3d-3e38-42df-aaf9-b5f8c289ff55/jordan-jumpman-slides-2C5ffD.png"
+              alt="Product 3">
+            <h3>Jordan JumpMan</h3>
+            <p>Just In</p>
+            <span class="price">$39.99</span>
+          </a>
+          <button>Buy</button>
+          <button>Add to Cart</button>
+        </div>
+      </div>
+    </div>
+</main>
